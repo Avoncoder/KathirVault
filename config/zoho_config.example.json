@@ -1,0 +1,44 @@
+{
+  "_help": "To turn on Sync Zoho: copy this file to zoho_config.json in the same folder and fill it in. Create a 'Self Client' at https://api-console.zoho.in (scope ZohoCRM.modules.READ,ZohoCRM.settings.READ) to get client_id, client_secret and a refresh_token. Use .com instead of .in if your Zoho account is not in India. 'fields' are the Zoho API names of the fields to read (max 50); you match them to our fields once in the mapping page. custom_view_id is optional (read only one Zoho list view). Keep this file private: it holds the Zoho login.",
+  "accounts_url": "https://accounts.zoho.in",
+  "api_domain": "https://www.zohoapis.in",
+  "client_id": "",
+  "client_secret": "",
+  "refresh_token": "",
+  "module": "Deals",
+  "custom_view_id": "",
+  "fields": [
+    "Consumer_Number",
+    "Deal_Name",
+    "State",
+    "Circle",
+    "Mailing_Address",
+    "Phone",
+    "Email",
+    "Capacity_kW",
+    "Phase",
+    "Panel_Make",
+    "Panel_Type",
+    "Panel_Watts",
+    "Panel_Serials",
+    "Inverter_Make",
+    "Inverter_Capacity",
+    "Inverter_Serials",
+    "Inverter_Phase",
+    "Plant_Type",
+    "Completion_Date",
+    "Meter_Number",
+    "Payment_Mode"
+  ],
+  "_help_books": "Optional. If invoices are made in Zoho Books, Sync Zoho also saves their PDFs into each state's 'Sales invoice PDFs' folder (the same folder you can fill by hand). Add scope ZohoBooks.invoices.READ when you generate the code. organization_id: Zoho Books > Settings > Organization Profile. place_of_supply: the Zoho Books state code for each state; invoices of other states are skipped. date_start (YYYY-MM-DD): only invoices from this date. Files already in the folder are never overwritten. Leave organization_id empty to switch this off.",
+  "books": {
+    "organization_id": "",
+    "api_domain": "https://www.zohoapis.in",
+    "place_of_supply": {
+      "kerala": "KL",
+      "tamil_nadu": "TN"
+    },
+    "date_start": "2026-04-01"
+  },
+  "_help_split": "With a shared settings folder: keep only the login here (accounts_url, api_domain, client_id, client_secret, refresh_token) and put module, custom_view_id, fields and books in zoho_fields.json (copy zoho_fields.example.json). zoho_fields.json is shared with every laptop; zoho_config.json never is. Values in zoho_fields.json win over the same ones here."
+}

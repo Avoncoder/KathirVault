@@ -1,0 +1,188 @@
+{
+  "_help": "Our own field names. The import wizard maps CRM columns to these. 'multi': true lets staff pick several columns (joined, or for serials: combined). Types: consumer_no, state, text, phone, number, date, serials, latitude. 'source': 'eb' = read from the EB PDF (section always is), never from the CRM import. 'source': 'online' = looked up online at Start, not mapped.",
+  "fields": [
+    {
+      "id": "consumer_no",
+      "label": "Consumer number",
+      "type": "consumer_no",
+      "import_required": true
+    },
+    {
+      "id": "customer_name",
+      "label": "Customer name",
+      "type": "text",
+      "import_required": true
+    },
+    {
+      "id": "state",
+      "label": "State",
+      "type": "state",
+      "import_required": true
+    },
+    {
+      "id": "circle",
+      "label": "Circle",
+      "type": "text"
+    },
+    {
+      "id": "address",
+      "label": "Customer address",
+      "type": "text",
+      "multi": true
+    },
+    {
+      "id": "premises_address",
+      "label": "Address where the system is installed",
+      "type": "text",
+      "multi": true
+    },
+    {
+      "id": "phone",
+      "label": "Contact number",
+      "type": "phone"
+    },
+    {
+      "id": "capacity_kw",
+      "label": "Installed capacity (kW)",
+      "type": "number"
+    },
+    {
+      "id": "phase",
+      "label": "Phase",
+      "type": "text",
+      "source": "eb"
+    },
+    {
+      "id": "module_make",
+      "label": "Panel make",
+      "type": "text"
+    },
+    {
+      "id": "module_type",
+      "label": "Panel type",
+      "type": "text"
+    },
+    {
+      "id": "module_watts",
+      "label": "Watts per panel (Wp)",
+      "type": "number"
+    },
+    {
+      "id": "module_count",
+      "label": "Number of panels",
+      "type": "number"
+    },
+    {
+      "id": "module_serials",
+      "label": "Panel serial numbers",
+      "type": "serials",
+      "multi": true
+    },
+    {
+      "id": "inverter_make",
+      "label": "Inverter make",
+      "type": "text"
+    },
+    {
+      "id": "inverter_capacity",
+      "label": "Inverter capacity",
+      "type": "text"
+    },
+    {
+      "id": "inverter_serial",
+      "label": "Inverter serial numbers (e.g. SN1 - 2kw, SN2 - 1kw)",
+      "type": "inverters",
+      "multi": true
+    },
+    {
+      "id": "inverter_phase",
+      "label": "Inverter type (single / three phase)",
+      "type": "text"
+    },
+    {
+      "id": "plant_type",
+      "label": "Type of plant (e.g. Ongrid)",
+      "type": "text"
+    },
+    {
+      "id": "payment_mode",
+      "label": "Payment mode (Cash / Loan)",
+      "type": "text"
+    },
+    {
+      "id": "email",
+      "label": "Customer email",
+      "type": "text"
+    },
+    {
+      "id": "alt_phone",
+      "label": "Alternate contact number",
+      "type": "phone"
+    },
+    {
+      "id": "bank_name",
+      "label": "Bank name",
+      "type": "text"
+    },
+    {
+      "id": "bank_account",
+      "label": "Bank account number",
+      "type": "text"
+    },
+    {
+      "id": "bank_ifsc",
+      "label": "Bank IFSC code",
+      "type": "text"
+    },
+    {
+      "id": "completion_date",
+      "label": "Installation completed on",
+      "type": "date"
+    },
+    {
+      "id": "commissioning_date",
+      "label": "Commissioning date",
+      "type": "date"
+    },
+    {
+      "id": "tariff_category",
+      "label": "Tariff / category",
+      "type": "text",
+      "source": "eb"
+    },
+    {
+      "id": "supply_voltage",
+      "label": "Supply voltage",
+      "type": "text",
+      "source": "eb"
+    },
+    {
+      "id": "connected_load_w",
+      "label": "Connected load (W)",
+      "type": "number",
+      "source": "eb"
+    },
+    {
+      "id": "meter_no_make",
+      "label": "Solar meter number & make",
+      "type": "text",
+      "multi": true
+    },
+    {
+      "id": "gps",
+      "label": "GPS latitude",
+      "type": "latitude",
+      "source": "online"
+    },
+    {
+      "id": "invoice_no",
+      "label": "KathirVault invoice number",
+      "type": "text"
+    },
+    {
+      "id": "invoice_date",
+      "label": "Invoice date",
+      "type": "text"
+    }
+  ]
+}

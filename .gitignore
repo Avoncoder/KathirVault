@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+
+# Built executables & PyInstaller artifacts
+release/
+*.exe
+
+# Separate project (kept locally, excluded from this repo)
+TNEB Service PDF/
+
+# Secrets & local machine config
+config/zoho_config.json
+selftest.txt
+
+# Runtime & customer data
+data/
+output/
+EB PDFs/
+Geotag Photos/
+Post KSEB Bills/
+Sales Invoices/

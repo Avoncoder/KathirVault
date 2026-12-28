@@ -1,0 +1,38 @@
+{
+  "_help": "Which Zoho records and fields Sync Zoho reads. Copy this file to zoho_fields.json. With a shared settings folder it is the same on every laptop; the login stays in each laptop's zoho_config.json.",
+  "module": "Deals",
+  "custom_view_id": "",
+  "fields": [
+    "Consumer_Number",
+    "Deal_Name",
+    "State",
+    "Circle",
+    "Mailing_Address",
+    "Phone",
+    "Email",
+    "Capacity_kW",
+    "Phase",
+    "Panel_Make",
+    "Panel_Type",
+    "Panel_Watts",
+    "Panel_Serials",
+    "Inverter_Make",
+    "Inverter_Capacity",
+    "Inverter_Serials",
+    "Inverter_Phase",
+    "Plant_Type",
+    "Completion_Date",
+    "Meter_Number",
+    "Payment_Mode"
+  ],
+  "_help_books": "Optional. If invoices are made in Zoho Books, Sync Zoho also saves their PDFs into each state's 'Sales invoice PDFs' folder (the same folder you can fill by hand). Add scope ZohoBooks.invoices.READ when you generate the code. organization_id: Zoho Books > Settings > Organization Profile. place_of_supply: the Zoho Books state code for each state; invoices of other states are skipped. date_start (YYYY-MM-DD): only invoices from this date. Files already in the folder are never overwritten. Leave organization_id empty to switch this off.",
+  "books": {
+    "organization_id": "",
+    "api_domain": "https://www.zohoapis.in",
+    "place_of_supply": {
+      "kerala": "KL",
+      "tamil_nadu": "TN"
+    },
+    "date_start": "2026-04-01"
+  }
+}
